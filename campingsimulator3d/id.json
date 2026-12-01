@@ -1,0 +1,48 @@
+{
+  "Names": "Camping Simulator 3D",
+  "url1": "http://facebook.com",
+  "url2": "http://facebook.com",
+  "url3": "http://facebook.com",
+  "gantion": "1",
+  "idiklanapp": "ca-app-pub-1587554627468750~2644264532",
+  "banner": "ca-app-pub-3940256099942544/6300978111",
+  "inters": "ca-app-pub-1587554627468750/2971567593",
+  "rewards": "ca-app-pub-1587554627468750/9237805079",
+  "unity_ads": "5940639",
+  "starappads": "",
+  "fbadsid": "",
+  "fb_banner": "",
+  "fb_inter": "",
+  "fb_reward": "",
+  "pesan": "",
+  "mopup": "",
+  "mopupbanner": "",
+  "startapp": "",
+  "iklanreaktif": "",
+  "inton": "1",
+  "banneron": "0",
+  "linkprivacy": "http://facebook.com",
+  "rewardon": "1",
+  "waktutimer": 500,
+  "redirect": "0",
+  "linkredirect": "http://facebook.com/",
+  "settingiklan": "1",
+  "trigeredafter": 3,
+  "more_games": [
+    {
+      "title": "Konoha Fighter",
+      "app_url": "https://play.google.com/store/apps/details?id=com.ngalaboh.konohafighter",
+      "icon_url": "https://fajarimam.github.io/nusantarasurvivor/konohafight.png"
+    },
+    {
+      "title": "Anime War",
+      "app_url": "https://play.google.com/store/apps/details?id=com.wilson.animebattleuniverse",
+      "icon_url": "https://fajarimam.github.io/gambar/anime.png"
+    }
+  ],
+  "test_ads": "1",
+  "free_coin_reward": "1000",
+  "interstitial_on_entry": "1",
+  "interstitial_on_exit": "1",
+  "online_only_modes": []
+}
