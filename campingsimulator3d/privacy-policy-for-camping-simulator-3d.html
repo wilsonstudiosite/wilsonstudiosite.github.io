@@ -1,1 +1,774 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b24">
+  <meta name="description"
+        content="Privacy Policy for Camping Simulator 3D by wilson dev.">
+
+  <title>Privacy Policy | Camping Simulator 3D</title>
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #091a16;
+      --panel: #112b23;
+      --border: #345044;
+      --text: #edf1e8;
+      --muted: #bdcbbf;
+      --gold: #f0cb82;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 24px;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(
+          ellipse at top right,
+          #294c37 0%,
+          transparent 45%
+        ),
+        var(--background);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    a {
+      color: var(--gold);
+      text-underline-offset: 4px;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover {
+      color: #fff0ce;
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 5px;
+    }
+
+    .container {
+      width: min(100% - 40px, 960px);
+      margin: 0 auto;
+    }
+
+    .site-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      padding: 25px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+    }
+
+    .brand-icon {
+      display: grid;
+      place-items: center;
+      width: 46px;
+      height: 46px;
+      border: 1px solid #b69c6266;
+      border-radius: 13px;
+      background: #e5c37b0b;
+      color: var(--gold);
+      font-size: 29px;
+    }
+
+    .brand-name {
+      display: block;
+      font-size: 14px;
+      line-height: 1.5;
+      letter-spacing: 1px;
+    }
+
+    .brand-developer {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .header-contact {
+      font-size: 13px;
+      text-decoration: none;
+    }
+
+    .hero {
+      padding: 55px 0 35px;
+    }
+
+    .eyebrow {
+      margin: 0 0 15px;
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0 0 20px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(44px, 8vw, 68px);
+      font-weight: normal;
+      line-height: 1.15;
+    }
+
+    .hero-description {
+      max-width: 680px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .metadata {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 25px;
+    }
+
+    .badge {
+      padding: 5px 13px;
+      border: 1px solid #71896966;
+      border-radius: 25px;
+      color: #d1ddce;
+      font-size: 12px;
+    }
+
+    .overview {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      margin-bottom: 35px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      background: var(--border);
+    }
+
+    .overview-item {
+      padding: 20px;
+      background: var(--panel);
+    }
+
+    .overview-item strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--gold);
+      font-size: 14px;
+    }
+
+    .overview-item p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .policy {
+      padding: 30px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: #10271fe8;
+    }
+
+    section {
+      margin-bottom: 28px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    h2 {
+      margin: 0 0 15px;
+      color: var(--text);
+      font-size: 22px;
+      line-height: 1.5;
+    }
+
+    p {
+      margin: 0 0 16px;
+      color: #d2dbcf;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 12px 0 18px;
+      padding-left: 23px;
+      color: #d2dbcf;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    .notice {
+      margin-top: 20px;
+      padding: 16px 18px;
+      border-left: 3px solid var(--gold);
+      border-radius: 0 10px 10px 0;
+      background: #e0bd740a;
+      color: #d9decf;
+      font-size: 14px;
+    }
+
+    .service-links {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .service-link {
+      display: block;
+      padding: 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #173127;
+      font-size: 14px;
+      text-decoration: none;
+    }
+
+    .service-link span {
+      display: block;
+      margin-top: 5px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .contact-card {
+      margin-top: 30px;
+      padding: 26px;
+      border: 1px solid #7e875066;
+      border-radius: 15px;
+      background: linear-gradient(120deg, #233c2b, #132e25);
+    }
+
+    .contact-card h2 {
+      margin-bottom: 10px;
+    }
+
+    .contact-email {
+      font-size: clamp(16px, 4vw, 22px);
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      margin-top: 35px;
+      padding: 25px 0;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    @media (max-width: 640px) {
+      .header-contact {
+        display: none;
+      }
+
+      .hero {
+        padding-top: 38px;
+      }
+
+      .overview,
+      .service-links {
+        grid-template-columns: 1fr;
+      }
+
+      .policy {
+        padding: 22px 18px;
+      }
+
+      h2 {
+        font-size: 20px;
+      }
+
+      footer {
+        flex-direction: column;
+        gap: 5px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    @media print {
+      :root {
+        color-scheme: light;
+      }
+
+      body {
+        background: white;
+        color: black;
+      }
+
+      .container {
+        width: 100%;
+      }
+
+      .site-header,
+      .overview,
+      .header-contact {
+        display: none;
+      }
+
+      .hero {
+        padding-top: 0;
+      }
+
+      .policy,
+      .contact-card,
+      .service-link,
+      .notice {
+        background: white;
+        border-color: #aaa;
+      }
+
+      h1,
+      h2,
+      p,
+      li,
+      strong,
+      .hero-description,
+      .badge,
+      footer {
+        color: black;
+      }
+
+      a,
+      .eyebrow {
+        color: #245c3b;
+      }
+    }
+  </style>
+</head>
+
+<body id="top">
+  <div class="container">
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">△</span>
+
+        <div>
+          <strong class="brand-name">CAMPING SIMULATOR 3D</strong>
+          <span class="brand-developer">by wilson dev</span>
+        </div>
+      </div>
+
+      <a class="header-contact" href="mailto:fajarimam67@gmail.com">
+        Contact the developer ↗
+      </a>
+    </header>
+
+    <main>
+      <div class="hero">
+        <p class="eyebrow">Your adventure. Your privacy.</p>
+
+        <h1>Privacy Policy</h1>
+
+        <p class="hero-description">
+          Learn how information is handled when you explore, camp,
+          and play Camping Simulator 3D.
+        </p>
+
+        <div class="metadata">
+          <span class="badge">
+            Last updated:
+            <time datetime="2026-12-02">December 2, 2026</time>
+          </span>
+
+          <span class="badge">Developer: wilson dev</span>
+        </div>
+      </div>
+
+      <div class="overview" aria-label="Policy overview">
+        <div class="overview-item">
+          <strong>Game progress</strong>
+          <p>
+            Game saves, preferences, and progress are stored on your device.
+          </p>
+        </div>
+
+        <div class="overview-item">
+          <strong>Advertising and downloads</strong>
+          <p>
+            The Game uses third-party services, including Google AdMob
+            and Google Play Asset Delivery.
+          </p>
+        </div>
+
+        <div class="overview-item">
+          <strong>Privacy questions</strong>
+          <p>
+            Contact
+            <a href="mailto:fajarimam67@gmail.com">
+              fajarimam67@gmail.com
+            </a>.
+          </p>
+        </div>
+      </div>
+
+      <article class="policy" aria-label="Privacy policy">
+        <section>
+          <h2>1. About this policy</h2>
+
+          <p>
+            <strong>wilson dev</strong> (“we,” “us,” or “our”) develops
+            <strong>Camping Simulator 3D</strong> (the “Game”).
+            This Privacy Policy explains how information is stored,
+            accessed, and processed when you play the Game, use its
+            online features, view advertisements, or contact us.
+          </p>
+
+          <p>
+            Third-party services and external websites linked from the
+            Game have their own privacy policies.
+          </p>
+        </section>
+
+        <section>
+          <h2>2. Information handled</h2>
+
+          <p>
+            <strong>Local game data.</strong>
+            The Game stores progress, in-game currency, inventory,
+            preferences, control layouts, and rewarded-ad claim records
+            on your device. Cached configuration, promotional images,
+            and downloaded game assets may also be stored locally.
+            Device or platform backup services may include app data
+            according to your settings.
+          </p>
+
+          <p>
+            <strong>Online connection data.</strong>
+            The Game connects to online services to check connectivity,
+            retrieve game and advertising configuration, load promotional
+            content, and download additional assets through Google Play
+            Asset Delivery. These connections make your IP address and
+            technical request information available to the service
+            receiving them. Service providers may retain operational
+            logs under their own policies.
+          </p>
+
+          <p>
+            <strong>Advertising information.</strong>
+            The Game uses Google AdMob. Depending on the SDK, device,
+            settings, and applicable consent, advertising services may
+            collect or process:
+          </p>
+
+          <ul>
+            <li>
+              IP address and approximate location inferred from it.
+            </li>
+            <li>
+              Advertising identifiers, app set identifiers, and other
+              device or account identifiers where applicable.
+            </li>
+            <li>
+              App and advertising interactions, such as app launches,
+              taps, and video views.
+            </li>
+            <li>
+              Diagnostic information relating to performance, errors,
+              or crashes.
+            </li>
+          </ul>
+
+          <p>
+            <strong>Information you send us.</strong>
+            If you email us, we receive your email address and the
+            information you include, such as a support request, bug
+            report, or privacy question. Please avoid sending sensitive
+            personal information unless it is necessary for your request.
+          </p>
+        </section>
+
+        <section>
+          <h2>3. How information is used</h2>
+
+          <p>
+            Information is used to operate and maintain the Game, save
+            local progress, apply preferences, deliver game content,
+            process confirmed in-game advertising rewards, respond to
+            support requests, and investigate technical issues.
+          </p>
+
+          <p>
+            Advertising providers use information to deliver and measure
+            advertisements, operate and improve their services, and
+            detect fraud or abuse. Advertising personalization depends
+            on your region, applicable requirements, consent, and device
+            or service settings.
+          </p>
+        </section>
+
+        <section>
+          <h2>4. Advertising and privacy choices</h2>
+
+          <p>
+            The Game includes interstitial advertisements and optional
+            rewarded advertisements. Rewarded advertisements offer
+            in-game benefits when the advertising service confirms that
+            the reward was earned.
+          </p>
+
+          <p>
+            Where required, Google’s User Messaging Platform presents
+            privacy or consent messages. You can review or change
+            available advertising choices through the Game’s
+            <strong>Privacy Options</strong> and
+            <strong>Ad Privacy Choices</strong> controls, where available.
+            The form offered may differ by region, consent status,
+            and service configuration.
+          </p>
+
+          <p>
+            You can also use Android’s advertising privacy settings to
+            manage, reset, or delete your advertising ID where supported.
+            Declining personalized advertisements does not necessarily
+            remove all advertisements or all technical information
+            processing.
+          </p>
+
+          <div class="notice">
+            This webpage explains the Game’s privacy practices.
+            To change in-app advertising consent, use the privacy
+            controls inside the Game. Visiting this page does not
+            change your consent settings.
+          </div>
+
+          <div class="service-links">
+            <a
+              class="service-link"
+              href="https://policies.google.com/privacy"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google Privacy Policy ↗
+              <span>How Google handles information</span>
+            </a>
+
+            <a
+              class="service-link"
+              href="https://policies.google.com/technologies/partner-sites"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google partner-app data use ↗
+              <span>
+                How Google uses information from apps using its services
+              </span>
+            </a>
+          </div>
+        </section>
+
+        <section>
+          <h2>5. Sharing and third-party services</h2>
+
+          <p>
+            The Game uses third-party services for advertising, consent
+            management, content hosting, and asset delivery. These services
+            receive information needed to respond to requests and operate
+            their features. Advertising partners participating in ad
+            delivery may also process information under their own policies.
+          </p>
+
+          <p>
+            Google Play handles asset delivery through its platform.
+            Configuration and promotional content may be served by
+            external hosting providers. Opening a promoted game or an
+            external link takes you to another service governed by
+            its own privacy policy.
+          </p>
+
+          <p>
+            We may disclose information we hold if required by applicable
+            law or necessary to investigate abuse, protect users, or
+            safeguard our legal rights.
+          </p>
+
+          <p>
+            Service providers may process information in countries other
+            than your own, where privacy laws may differ.
+          </p>
+        </section>
+
+        <section>
+          <h2>6. Storage, retention, and deletion</h2>
+
+          <p>
+            Local saves and preferences remain on your device until reset,
+            replaced, or removed. Cached configuration, images, and assets
+            may remain until updated, cleared, or removed with the app.
+          </p>
+
+          <p>
+            You can remove locally stored app data through Android’s
+            <strong>Clear storage</strong> control or by uninstalling
+            the Game. This may permanently erase your progress.
+            Manage any separate cloud or device backups through the
+            relevant platform. Removing local app data does not
+            necessarily remove backup copies.
+          </p>
+
+          <p>
+            We retain support correspondence for as long as reasonably
+            needed to respond to requests, resolve issues, and meet
+            applicable legal obligations. Advertising, hosting, and
+            platform providers retain information under their own policies.
+          </p>
+        </section>
+
+        <section>
+          <h2>7. Your choices and privacy rights</h2>
+
+          <p>
+            Depending on where you live and applicable law, you may have
+            rights to request access to, correction of, deletion of,
+            or a copy of personal information, and to object to or
+            restrict certain processing.
+          </p>
+
+          <p>
+            You may also be able to withdraw consent where processing
+            relies on it or raise concerns with a relevant privacy
+            authority. Withdrawing consent does not affect processing
+            that was lawful before withdrawal.
+          </p>
+
+          <p>
+            For information held by us, contact
+            <a href="mailto:fajarimam67@gmail.com">
+              fajarimam67@gmail.com
+            </a>.
+            Explain your request and your connection to the Game.
+            We may need proportionate information to verify and respond
+            to your request. Please do not send passwords or unnecessary
+            identity documents.
+          </p>
+
+          <p>
+            For information controlled independently by Google or
+            another provider, use that provider’s privacy controls
+            or request procedures.
+          </p>
+        </section>
+
+        <section>
+          <h2>8. Children’s privacy</h2>
+
+          <p>
+            Parents and guardians should review the Game’s store age
+            rating and supervise age-appropriate use. We do not knowingly
+            request personal information directly from children.
+          </p>
+
+          <p>
+            If you believe a child has provided personal information
+            to us, contact us so we can investigate and take appropriate
+            steps, including deletion where required.
+          </p>
+        </section>
+
+        <section>
+          <h2>9. Security</h2>
+
+          <p>
+            We use reasonable measures to protect information handled by
+            the Game. No method of electronic storage or internet
+            transmission is completely secure, and we cannot guarantee
+            absolute security.
+          </p>
+
+          <p>
+            Keep your device and operating system updated, and avoid
+            sharing sensitive information in support messages unless
+            necessary.
+          </p>
+        </section>
+
+        <section>
+          <h2>10. Changes to this policy</h2>
+
+          <p>
+            We may update this policy when the Game, services, or
+            information-handling practices change. We will update the
+            date at the top of this page. Where required, additional
+            notice or consent will be provided for material changes.
+          </p>
+        </section>
+
+        <section>
+          <h2>11. Contact</h2>
+
+          <p>
+            For privacy questions or requests relating to
+            Camping Simulator 3D, please contact:
+          </p>
+
+          <p>
+            <strong>Developer:</strong> wilson dev<br>
+            <strong>Email:</strong>
+            <a href="mailto:fajarimam67@gmail.com">
+              fajarimam67@gmail.com
+            </a><br>
+            <strong>Game:</strong> Camping Simulator 3D
+          </p>
+        </section>
+      </article>
+
+      <div class="contact-card">
+        <p class="eyebrow">Privacy and support</p>
+        <h2>Contact wilson dev</h2>
+
+        <a
+          class="contact-email"
+          href="mailto:fajarimam67@gmail.com"
+        >
+          fajarimam67@gmail.com
+        </a>
+      </div>
+    </main>
+
+    <footer>
+      <span>© 2026 wilson dev · Camping Simulator 3D</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </div>
+</body>
+</html>
