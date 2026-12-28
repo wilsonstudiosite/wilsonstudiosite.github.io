@@ -44,5 +44,6 @@
   "free_coin_reward": "1000",
   "interstitial_on_entry": "1",
   "interstitial_on_exit": "1",
-  "online_only_modes": []
+  "online_only_modes": [],
+  "require_online": 1
 }
