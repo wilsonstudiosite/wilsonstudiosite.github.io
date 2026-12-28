@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "app": {
+    "name": "Itachi Wallpaper — Fan Art Demo",
+    "maintenance": false,
+    "maintenance_message": "Please try again later.",
+    "minimum_version_code": 1,
+    "update_url": "",
+    "privacy_policy": "",
+    "download_enabled": true,
+    "splash_image": "",
+    "splash_enabled": true,
+    "splash_duration_ms": 3000,
+    "splash_background": "",
+    "splash_show_title": true,
+    "splash_delivery": "bundled",
+    "tagline": "A collection of night, rain and crimson moons.",
+    "grid_title": "Itachi collection",
+    "apply_rules": {
+      "static_targets": [
+        "home",
+        "lock",
+        "both"
+      ],
+      "live_enabled": true,
+      "reward_targets": [],
+      "reward_live": true,
+      "reward_scope": "marked",
+      "ad_unavailable": "allow",
+      "reuse_premium_unlock": true
+    }
+  },
+  "theme": {
+    "primary": "#D74957",
+    "background": "#101016",
+    "text": "#F8F4F5",
+    "columns": 2,
+    "radius": 16,
+    "spacing": 9,
+    "card_ratio": 0.5625,
+    "show_search": true,
+    "components": [
+      "toolbar",
+      "featured_banner",
+      "filters",
+      "wallpaper_grid",
+      "bottom_navigation"
+    ],
+    "card_style": "below",
+    "show_title": true,
+    "show_badges": true,
+    "show_favorite": true,
+    "nav_position": "bottom",
+    "padding": 14,
+    "hero_height": 190,
+    "canvas": {
+      "enabled": false,
+      "screens": {}
+    },
+    "ui": {
+      "icon_pack": "outline",
+      "nav_style": "pill",
+      "nav_labels": true,
+      "nav_height": 76,
+      "icon_size": 24,
+      "nav_order": [
+        "Home",
+        "Live",
+        "Static",
+        "Favorites",
+        "Settings"
+      ],
+      "gallery_preset": "classic",
+      "grouping": "none",
+      "group_limit": 10,
+      "group_order": [],
+      "group_counts": true,
+      "touch_effect": "scale",
+      "touch_duration_ms": 150,
+      "touch_intensity": 65,
+      "hover_enabled": true,
+      "settings_style": "cards",
+      "settings_sections": [
+        "status",
+        "appearance",
+        "privacy",
+        "storage",
+        "about"
+      ]
+    }
+  },
+  "ads": {
+    "enabled": true,
+    "test_mode": true,
+    "banner": {
+      "enabled": true,
+      "id": "ca-app-pub-3940256099942544/6300978111",
+      "placement": "bottom",
+      "screens": [
+        "Home",
+        "Live",
+        "Static"
+      ]
+    },
+    "interstitial": {
+      "enabled": true,
+      "id": "ca-app-pub-3940256099942544/1033173712",
+      "interval_seconds": 150,
+      "click_interval": 3,
+      "events": [
+        "preview_exit"
+      ]
+    },
+    "rewarded": {
+      "enabled": true,
+      "id": "ca-app-pub-3940256099942544/5224354917"
+    },
+    "app_open": {
+      "enabled": true,
+      "id": "ca-app-pub-3940256099942544/9257395921"
+    }
+  },
+  "categories": [
+    {
+      "id": "crimson",
+      "name": "Crimson"
+    },
+    {
+      "id": "night",
+      "name": "Night"
+    },
+    {
+      "id": "nature",
+      "name": "Nature"
+    },
+    {
+      "id": "portrait",
+      "name": "Portrait"
+    },
+    {
+      "id": "live",
+      "name": "Live"
+    }
+  ],
+  "wallpapers": [
+    {
+      "id": "itachi_01",
+      "title": "Crimson Moon",
+      "category": "crimson",
+      "type": "static",
+      "image": "media/static/01_crimson_moon.webp",
+      "thumbnail": "media/thumbs/01_crimson_moon.webp",
+      "delivery": "hosted",
+      "resolution": "1080 × 1920",
+      "featured": true,
+      "premium": false,
+      "enabled": true,
+      "reward_apply": false,
+      "free_apply": true
+    },
+    {
+      "id": "itachi_02",
+      "title": "Rainy Sharingan",
+      "category": "portrait",
+      "type": "static",
+      "image": "media/static/02_rainy_sharingan.webp",
+      "thumbnail": "media/thumbs/02_rainy_sharingan.webp",
+      "delivery": "hosted",
+      "resolution": "1080 × 1920",
+      "featured": false,
+      "premium": false,
+      "enabled": true,
+      "reward_apply": false,
+      "free_apply": true
+    },
+    {
+      "id": "itachi_03",
+      "title": "Autumn Silence",
+      "category": "nature",
+      "type": "static",
+      "image": "media/static/03_autumn_silence.webp",
+      "thumbnail": "media/thumbs/03_autumn_silence.webp",
+      "delivery": "hosted",
+      "resolution": "1080 × 1920",
+      "featured": false,
+      "premium": false,
+      "enabled": true,
+      "reward_apply": false,
+      "free_apply": true
+    },
+    {
+      "id": "itachi_04",
+      "title": "Moonlit Bamboo",
+      "category": "nature",
+      "type": "static",
+      "image": "media/static/04_moonlit_bamboo.webp",
+      "thumbnail": "media/thumbs/04_moonlit_bamboo.webp",
+      "delivery": "hosted",
+      "resolution": "1080 × 1920",
+      "featured": false,
+      "premium": false,
+      "enabled": true,
+      "reward_apply": false,
+      "free_apply": true
+    },
+    {
+      "id": "itachi_05",
+      "title": "Scarlet Shadow",
+      "category": "crimson",
+      "type": "static",
+      "image": "media/static/05_scarlet_shadow.webp",
+      "thumbnail": "media/thumbs/05_scarlet_shadow.webp",
+      "delivery": "hosted",
+      "resolution": "1080 × 1920",
+      "featured": false,
+      "premium": false,
+      "enabled": true,
+      "reward_apply": false,
+      "free_apply": true
+    },
+    {
+      "id": "itachi_06",
+      "title": "Violet Storm",
+      "category": "night",
+      "type": "static",
+      "image": "media/static/06_violet_storm.webp",
+      "thumbnail": "media/thumbs/06_violet_storm.webp",
+      "delivery": "hosted",
+      "resolution": "1080 × 1920",
+      "featured": false,
+      "premium": false,
+      "enabled": true,
+      "reward_apply": false,
+      "free_apply": true
+    },
+    {
+      "id": "itachi_07",
+      "title": "Silent Snow",
+      "category": "nature",
+      "type": "static",
+      "image": "media/static/07_silent_snow.webp",
+      "thumbnail": "media/thumbs/07_silent_snow.webp",
+      "delivery": "hosted",
+      "resolution": "1080 × 1920",
+      "featured": false,
+      "premium": false,
+      "enabled": true,
+      "reward_apply": false,
+      "free_apply": true
+    },
+    {
+      "id": "itachi_08",
+      "title": "Amber Sunset",
+      "category": "nature",
+      "type": "static",
+      "image": "media/static/08_amber_sunset.webp",
+      "thumbnail": "media/thumbs/08_amber_sunset.webp",
+      "delivery": "hosted",
+      "resolution": "1080 × 1920",
+      "featured": true,
+      "premium": false,
+      "enabled": true,
+      "reward_apply": false,
+      "free_apply": true
+    },
+    {
+      "id": "itachi_09",
+      "title": "Emerald Lanterns",
+      "category": "night",
+      "type": "static",
+      "image": "media/static/09_emerald_lanterns.webp",
+      "thumbnail": "media/thumbs/09_emerald_lanterns.webp",
+      "delivery": "hosted",
+      "resolution": "1080 × 1920",
+      "featured": false,
+      "premium": false,
+      "enabled": true,
+      "reward_apply": false,
+      "free_apply": true
+    },
+    {
+      "id": "itachi_10",
+      "title": "Ember Ravens",
+      "category": "portrait",
+      "type": "static",
+      "image": "media/static/10_ember_ravens.webp",
+      "thumbnail": "media/thumbs/10_ember_ravens.webp",
+      "delivery": "hosted",
+      "resolution": "1080 × 1920",
+      "featured": false,
+      "premium": false,
+      "enabled": true,
+      "reward_apply": false,
+      "free_apply": true
+    },
+    {
+      "id": "itachi_live_01",
+      "title": "Crimson Moon — Live",
+      "category": "live",
+      "type": "live",
+      "video": "media/live/11_crimson_moon_live.mp4",
+      "thumbnail": "media/thumbs/11_crimson_moon_live.webp",
+      "delivery": "hosted",
+      "resolution": "1080 × 1920",
+      "featured": true,
+      "premium": false,
+      "enabled": true,
+      "reward_apply": true,
+      "free_apply": false
+    }
+  ]
+}
