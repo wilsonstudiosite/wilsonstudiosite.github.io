@@ -30,7 +30,7 @@
       "live_enabled": true,
       "reward_live": true,
       "reward_scope": "all",
-      "ad_unavailable": "allow",
+      "ad_unavailable": "block",
       "reuse_premium_unlock": true
     },
     "download_destination": "gallery",
@@ -776,10 +776,10 @@
       "download_mode": "inherit",
       "title": "itachi thunder",
       "source_filename": "itachi thunder.mp4",
-      "thumbnail": "media/uws/b29b5ed65139d5ea5a9ba44ddb9775ffa62e1ef9f2be76e7df8f73d53eafebc7.webp",
+      "thumbnail": "https://wilsonstudiosite.github.io/itachiwallpaper/media/uws/b29b5ed65139d5ea5a9ba44ddb9775ffa62e1ef9f2be76e7df8f73d53eafebc7.webp",
       "resolution": "720 × 1280",
       "delivery": "hosted",
-      "video": "media/uws/bbabfcf375b183bc507c9ec81c045c70598089d1ce74b575f61b12c39c8d7de8.mp4"
+      "video": "https://wilsonstudiosite.github.io/itachiwallpaper/media/uws/bbabfcf375b183bc507c9ec81c045c70598089d1ce74b575f61b12c39c8d7de8.mp4"
     },
     {
       "id": "wall_854a7ed0dcfe470f",
@@ -793,10 +793,10 @@
       "download_mode": "inherit",
       "title": "red moon fly",
       "source_filename": "red moon fly.mp4",
-      "thumbnail": "media/uws/d1d6daf845e7b5e3ff6f877e28e2d287a45077294947a0d317f4574524bb2426.webp",
+      "thumbnail": "https://wilsonstudiosite.github.io/itachiwallpaper/media/uws/d1d6daf845e7b5e3ff6f877e28e2d287a45077294947a0d317f4574524bb2426.webp",
       "resolution": "720 × 1280",
       "delivery": "hosted",
-      "video": "media/uws/fcda7408645c7572180beb2a5293214423cb81819c8f908369b1b66190216590.mp4"
+      "video": "https://wilsonstudiosite.github.io/itachiwallpaper/media/uws/fcda7408645c7572180beb2a5293214423cb81819c8f908369b1b66190216590.mp4"
     },
     {
       "id": "wall_985d4485f8774827",
@@ -810,10 +810,10 @@
       "download_mode": "inherit",
       "title": "red moon",
       "source_filename": "red moon.mp4",
-      "thumbnail": "media/uws/de3e2bddc5e5a1597ea21399712f924f574d24baf222453f0145a95563128d77.webp",
+      "thumbnail": "https://wilsonstudiosite.github.io/itachiwallpaper/media/uws/de3e2bddc5e5a1597ea21399712f924f574d24baf222453f0145a95563128d77.webp",
       "resolution": "720 × 1280",
       "delivery": "hosted",
-      "video": "media/uws/62f4a9c92487b304f498a94ca13f86d0972f88fafa79209ed77eb932f7021c64.mp4"
+      "video": "https://wilsonstudiosite.github.io/itachiwallpaper/media/uws/62f4a9c92487b304f498a94ca13f86d0972f88fafa79209ed77eb932f7021c64.mp4"
     },
     {
       "id": "wall_61f585bfc7fc4a62",
@@ -827,10 +827,10 @@
       "download_mode": "inherit",
       "title": "susanoo",
       "source_filename": "susanoo.mp4",
-      "thumbnail": "media/uws/2922f78cd07dc3118ff2e1bcfeb3d128def8235300103791d21a030bd5dbd835.webp",
+      "thumbnail": "https://wilsonstudiosite.github.io/itachiwallpaper/media/uws/2922f78cd07dc3118ff2e1bcfeb3d128def8235300103791d21a030bd5dbd835.webp",
       "resolution": "720 × 1280",
       "delivery": "hosted",
-      "video": "media/uws/c2d89d00fb20c2ce7e068995f1d22375eed9bc8a7880ba1e6bbcdb2178b905fd.mp4"
+      "video": "https://wilsonstudiosite.github.io/itachiwallpaper/media/uws/c2d89d00fb20c2ce7e068995f1d22375eed9bc8a7880ba1e6bbcdb2178b905fd.mp4"
     }
   ]
 }
