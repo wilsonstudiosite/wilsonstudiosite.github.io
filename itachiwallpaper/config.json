@@ -29,7 +29,7 @@
       ],
       "live_enabled": true,
       "reward_live": true,
-      "reward_scope": "marked",
+      "reward_scope": "all",
       "ad_unavailable": "allow",
       "reuse_premium_unlock": true
     },
