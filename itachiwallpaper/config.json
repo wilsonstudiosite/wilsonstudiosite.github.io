@@ -43,21 +43,33 @@
     "redirect_enabled": false,
     "redirect_url": "",
     "redirect_message": "Our wallpaper collection has a new home.",
-    "redirect_mode": "automatic"
+    "redirect_mode": "automatic",
+    "wallpaper_tools": {
+      "carousel": false,
+      "time_of_day": false,
+      "amoled": false,
+      "particles": false,
+      "crop": false,
+      "live_speed": false,
+      "parallax": false,
+      "offline": false,
+      "clock": false,
+      "schedule": false
+    }
   },
   "theme": {
-    "primary": "#D74957",
-    "background": "#101016",
-    "text": "#F8F4F5",
+    "primary": "#FF607D",
+    "background": "#17121B",
+    "text": "#FFF3F6",
     "columns": 2,
-    "radius": 16,
-    "spacing": 9,
-    "card_ratio": 0.56,
+    "radius": 8,
+    "spacing": 12,
+    "card_ratio": 0.64,
     "show_search": true,
     "components": [
       "toolbar",
-      "featured_banner",
       "filters",
+      "featured_banner",
       "wallpaper_grid",
       "bottom_navigation"
     ],
@@ -65,18 +77,18 @@
     "show_title": true,
     "show_badges": true,
     "show_favorite": true,
-    "nav_position": "bottom",
-    "padding": 14,
-    "hero_height": 190,
+    "nav_position": "top",
+    "padding": 10,
+    "hero_height": 160,
     "canvas": {
       "enabled": false,
       "screens": {}
     },
     "ui": {
-      "icon_pack": "outline",
-      "nav_style": "pill",
+      "icon_pack": "rounded",
+      "nav_style": "bar",
       "nav_labels": true,
-      "nav_height": 76,
+      "nav_height": 74,
       "icon_size": 24,
       "nav_order": [
         "Home",
@@ -85,11 +97,18 @@
         "Favorites",
         "Settings"
       ],
-      "gallery_preset": "classic",
+      "gallery_preset": "mosaic",
       "grouping": "none",
       "group_limit": 10,
-      "group_order": [],
-      "group_counts": true,
+      "group_order": [
+        "crimson",
+        "night",
+        "portrait",
+        "nature",
+        "live",
+        "static"
+      ],
+      "group_counts": false,
       "touch_effect": "scale",
       "touch_duration_ms": 150,
       "touch_intensity": 65,
@@ -101,9 +120,113 @@
         "privacy",
         "storage",
         "about"
+      ],
+      "action_style": "solid",
+      "transition_style": "scale",
+      "transition_duration_ms": 220,
+      "nav_icon_pack": "ribbon_tone",
+      "action_icon_pack": "prism_bold",
+      "icon_pack_v2": "ribbon_bold"
+    },
+    "show_resolution": false,
+    "preset_canvas": {
+      "Preview": [
+        {
+          "id": "back",
+          "x": 25,
+          "y": 8,
+          "w": 240,
+          "h": 72
+        },
+        {
+          "id": "favorite",
+          "x": 650,
+          "y": 8,
+          "w": 325,
+          "h": 72
+        },
+        {
+          "id": "media",
+          "x": 25,
+          "y": 108,
+          "w": 950,
+          "h": 509
+        },
+        {
+          "id": "title",
+          "x": 25,
+          "y": 625,
+          "w": 950,
+          "h": 54
+        },
+        {
+          "id": "details",
+          "x": 25,
+          "y": 681,
+          "w": 950,
+          "h": 38
+        },
+        {
+          "id": "apply",
+          "x": 25,
+          "y": 745,
+          "w": 950,
+          "h": 72
+        },
+        {
+          "id": "save",
+          "x": 25,
+          "y": 824,
+          "w": 950,
+          "h": 70
+        },
+        {
+          "id": "banner",
+          "x": 25,
+          "y": 910,
+          "w": 950,
+          "h": 80
+        }
+      ],
+      "Splash": [
+        {
+          "id": "logo",
+          "x": 380,
+          "y": 200,
+          "w": 240,
+          "h": 200
+        },
+        {
+          "id": "title",
+          "x": 40,
+          "y": 430,
+          "w": 920,
+          "h": 95
+        },
+        {
+          "id": "progress",
+          "x": 430,
+          "y": 650,
+          "w": 140,
+          "h": 60
+        }
       ]
     },
-    "show_resolution": false
+    "creative_presets": {
+      "home": 7,
+      "navigation": 5,
+      "detail": 4,
+      "splash": 9,
+      "category": 4,
+      "transition": 13,
+      "buttons": 62,
+      "portrait": 9,
+      "feature": 6
+    },
+    "store_artwork": {
+      "portrait": 9,
+      "feature": 6
+    }
   },
   "ads": {
     "enabled": true,
@@ -844,10 +967,10 @@
       "download_mode": "inherit",
       "title": "itachi moon",
       "source_filename": "itachi moon.mp4",
-      "thumbnail": "media/uws/4333f76b9a24ed2b2fb0c976af59d2eeff84c9df8be0998a55af168f66766986.webp",
+      "thumbnail": "https://wilsonstudiosite.github.io/itachiwallpaper/media/uws/4333f76b9a24ed2b2fb0c976af59d2eeff84c9df8be0998a55af168f66766986.webp",
       "resolution": "360 × 640",
       "delivery": "hosted",
-      "video": "media/uws/eeebabdbd2efb6a5c4d1417a07ae3ae028c6b815baa6209de2e04f9a35b43ab9.mp4"
+      "video": "https://wilsonstudiosite.github.io/itachiwallpaper/media/uws/eeebabdbd2efb6a5c4d1417a07ae3ae028c6b815baa6209de2e04f9a35b43ab9.mp4"
     }
   ]
 }
