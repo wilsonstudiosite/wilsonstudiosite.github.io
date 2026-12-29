@@ -831,6 +831,23 @@
       "resolution": "720 × 1280",
       "delivery": "hosted",
       "video": "https://wilsonstudiosite.github.io/itachiwallpaper/media/uws/c2d89d00fb20c2ce7e068995f1d22375eed9bc8a7880ba1e6bbcdb2178b905fd.mp4"
+    },
+    {
+      "id": "wall_f93b3fde459249ae",
+      "type": "live",
+      "category": "live",
+      "premium": false,
+      "featured": false,
+      "enabled": true,
+      "reward_apply": false,
+      "free_apply": false,
+      "download_mode": "inherit",
+      "title": "itachi moon",
+      "source_filename": "itachi moon.mp4",
+      "thumbnail": "media/uws/4333f76b9a24ed2b2fb0c976af59d2eeff84c9df8be0998a55af168f66766986.webp",
+      "resolution": "360 × 640",
+      "delivery": "hosted",
+      "video": "media/uws/eeebabdbd2efb6a5c4d1417a07ae3ae028c6b815baa6209de2e04f9a35b43ab9.mp4"
     }
   ]
 }
